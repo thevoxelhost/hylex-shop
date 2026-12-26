@@ -1,0 +1,8 @@
+{
+  "name": "Remix Hylex Store App Builder",
+  "description": "Generate a production-ready React Native store app with mobile banking and crypto payment gateways, plus an Android APK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
